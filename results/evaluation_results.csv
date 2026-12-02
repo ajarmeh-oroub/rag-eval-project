@@ -1,0 +1,16 @@
+question,faithfulness,answer_relevancy,context_precision_with_reference,context_recall
+What approach was used to gather data for the analysis of healthcare delivery barriers?,1.0,0.7203484031362337,0.9999999999,1.0
+What is the title or heading of the provided passage?,1.0,0.0,0.9999999999,1.0
+What time period does the study examining health policy financing in Jordan analyze?,1.0,0.6827265690276606,0.9999999999,1.0
+"Which households were particularly associated with increased reliance on private, out-of-pocket spending during periods of reduced government health expenditure?",1.0,0.6277901655877478,0.9999999999,1.0
+What fluctuated considerably from year to year depending on regional humanitarian needs and donor priorities?,1.0,0.6188001319975723,0.99999999995,1.0
+What does the research recommend alongside targeted subsidies to protect lower-income households?,1.0,0.6756549490225984,0.9999999999,1.0
+When was the data retrieved from the World Health Organization Global Health Expenditure database?,1.0,0.6850734081885936,0.9999999999,1.0
+What was Jordan's current health expenditure as a percentage of GDP in 2019?,1.0,0.9845172877068955,0.9999999999,1.0
+What percentage of current health expenditure did domestic general government spending make up in 2019?,1.0,0.9999999999999997,0.9999999999,1.0
+What percentage of current health expenditure did domestic private health expenditure account for in 2019?,1.0,0.9999999999999996,0.9999999999,1.0
+How is Jordan's health financing system roughly split according to the passage?,1.0,0.9565266433360624,0.9999999999,1.0
+What is the source of the Jordan Economic Overview?,1.0,0.6511312198088293,0.9999999999,1.0
+What is Jordan's population as classified by the World Bank in 2023?,1.0,0.8888070801290496,0.9999999999,1.0
+What was Jordan's gross domestic product in 2023?,1.0,1.0000000000000002,0.9999999999,1.0
+To what percentage of GDP did Jordan narrow its budget deficit during 2023?,1.0,0.9537662449966922,0.9999999999,1.0

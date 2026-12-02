@@ -1,0 +1,9 @@
+Research Summary
+
+This study examines health policy financing in Jordan, analyzing patterns in public and private health expenditure between 2013 and 2019. Using national health accounts data combined with international benchmarking sources, the research investigates how shifts in government health spending relate to access to care and health outcomes across different regions of the country.
+
+The analysis finds that periods of reduced government health expenditure as a share of GDP were associated with increased reliance on private, out-of-pocket spending, particularly among lower-income households. This shift placed a greater financial burden on households seeking care, especially for chronic disease management and maternal health services.
+
+The study also highlights the role of external donor financing in supporting health system resilience during periods of economic strain, noting that external health expenditure fluctuated considerably from year to year depending on regional humanitarian needs and donor priorities.
+
+Based on these findings, the research recommends strengthening domestic health financing mechanisms to reduce dependency on volatile external funding, alongside targeted subsidies to protect lower-income households from catastrophic health expenditure.

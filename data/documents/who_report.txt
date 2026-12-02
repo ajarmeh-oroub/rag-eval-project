@@ -1,0 +1,10 @@
+Jordan Health Expenditure Summary
+Source: World Health Organization Global Health Expenditure database (apps.who.int/nha/database). The data was retrieved on April 7, 2023.
+
+Jordan's current health expenditure stood at 7.58% of GDP in 2019, the most recent year with complete data at the time of retrieval. This figure had fluctuated over the preceding decade, moving from 7.17% in 2013 up to a peak of 7.98% in 2017 before settling at 7.58% in 2019. Current health expenditure per capita reached 334.04 US dollars in 2019, up from 159.15 US dollars in 2000, though the series also shows a slightly higher value of 337.76 US dollars in 2017 before declining again.
+
+Domestic general government spending made up 51.18% of current health expenditure in 2019, equivalent to 3.88% of GDP. Government health spending as a share of total health spending had been higher earlier in the decade, reaching 64.48% in 2014, before falling to a low of 44.80% in 2017 and partially recovering by 2019.
+
+Domestic private health expenditure accounted for 45.69% of current health expenditure in 2019, reflecting substantial out-of-pocket and privately financed spending alongside the public system. External sources, including donor funding and international assistance, contributed a comparatively small share of current health expenditure, at 3.13% in 2019, down from a high of 9.30% in 2017.
+
+Together, these figures describe a health financing system in Jordan that is roughly split between government and private sources, with government spending covering slightly more than half of current health expenditure, private spending covering nearly half, and external financing playing a minor but variable role from year to year.
